@@ -1,0 +1,5 @@
+C:\aaa\github--TMD--is-2026-sk2\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.GeneratedMSBuildEditorConfig.editorconfig
+C:\aaa\github--TMD--is-2026-sk2\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.AssemblyInfoInputs.cache
+C:\aaa\github--TMD--is-2026-sk2\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.AssemblyInfo.cs
+C:\aaa\github--TMD--is-2026-sk2\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.csproj.CoreCompileInputs.cache
+C:\aaa\github--TMD--is-2026-sk2\IS-Programy\program005a-max-min\obj\Debug\net10.0\program005a-max-min.sourcelink.json

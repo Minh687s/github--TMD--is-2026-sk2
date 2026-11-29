@@ -54,8 +54,8 @@ while(again.ToLower() == "a" )
     
 
    
-    int max = myRandNubs[0];
-    int min = myRandNubs[0];
+    int max = myRandNumbs[0];
+    int min = myRandNumbs[0];
     int posMax = 0;
     int posMin = 0; 
     for (int i = 1; i < n; i++)
@@ -75,9 +75,80 @@ while(again.ToLower() == "a" )
     Console.WriteLine ("********************************************");
     Console.WriteLine ($"Maximum: {max})");
     Console.WriteLine ($"Pozice: {posMax})");
-    Console.WriteLine ($"Minimum: {min} (pozice: {posMin})");
+    Console.WriteLine ($"Minimum: {min})");
     Console.WriteLine ($"Pozice: {posMin})");
     Console.WriteLine ("********************************************");
+
+    Console.WriteLine($"Maximum: {max}");
+    Console.Write("Pozice maximálních prvků: ");
+    int countMax = 0;
+    for (int i = 0; i < n; i++)
+    {
+    if (myRandNumbs[i] == max)
+    {
+        Console.Write($"{i}; ");
+        countMax++;
+    }
+    }
+    Console.WriteLine();
+    if (countMax > 1)
+    {
+    Console.WriteLine($"Počet maximálních hodnot: {countMax}");
+    }
+    Console.WriteLine($"Minimum: {min}");
+
+    Console.Write("Pozice minimálních prvků: ");
+    int countMin = 0;
+    for (int i = 0; i < n; i++)
+    {
+    if (myRandNumbs[i] == min)
+    {
+        Console.Write($"{i}; ");
+        countMin++;
+    }
+    }
+    Console.WriteLine();
+    if (countMin > 1)
+    {
+    Console.WriteLine($"Počet minimálních hodnot: {countMin}");
+    }
+
+    if (max >= 3)
+    {
+        for (int i = 0; i < max; i ++)
+        {
+           int spaces = 0;
+           int stars = 0; 
+           if (i < max / 2)
+            {
+                spaces = i;
+                stars = max - 2 * i;
+
+            }
+            else
+            {
+               spaces = max - i - 1;
+               stars = 2 * i - max + 2;
+            }
+            for (int sp = 0; sp < spaces; sp++)
+            {
+               Console.Write(" ");
+            }
+            for (int st = 0; st < stars; st++)
+            {
+                Console.Write("*");
+            }
+            Console.WriteLine();
+        }
+        
+    }
+    else
+    {
+        Console.WriteLine ("Maximum je menší než 3, obrazec se nevykreslí."); 
+    }
+
+
+
     // Jádro algoritmu
     
     // Dotaz směrem k uživateli na opakování
