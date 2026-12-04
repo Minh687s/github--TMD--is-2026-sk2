@@ -119,6 +119,7 @@ while(again.ToLower() == "a" )
             Console.Write($"Binární  zápis: {remainders[i]}");
         }
         Console.WriteLine();
+        Console.WriteLine();
     }
     // Konec jádra konkrétního algoritmu
 
