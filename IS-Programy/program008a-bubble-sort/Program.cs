@@ -60,10 +60,10 @@ while(again.ToLower() == "a" )
     Console.WriteLine("******************************************");
     for (int i = 0; i < n - 1; i ++)
     {
-        for (int j = 0; j < n - 1; j ++);
+        for (int j = 0; j < n - 1; j ++)
         {   
             numberCompare++;
-            if(myRandNumbs[j] > myRandnumbs[j + 1])
+            if(myRandNumbs[j] > myRandNumbs[j + 1])
             {
                 int tmp = myRandNumbs[j + 1];
                 myRandNumbs[j + 1] = myRandNubs [j];
