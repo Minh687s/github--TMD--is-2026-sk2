@@ -66,13 +66,39 @@ while(again.ToLower() == "a" )
             if(myRandNumbs[j] < myRandNumbs[j + 1])
             {
                 int tmp = myRandNumbs[j + 1];
-                myRandNumbs[j + 1] = myRandNubs [j];
+                myRandNumbs[j + 1] = myRandNumbs [j];
                 myRandNumbs[j] = tmp;
                 numberChange++;
              }
         }
     }
-
+    int max = myRandNumbs[0];
+    int druheMax = max;
+    for (int i = 1; i < n; i++) 
+    {
+        if (myRandNumbs[i] < max) 
+        {
+        druheMax = myRandNumbs[i];
+        break;
+        }
+    }
+    int vyska = druheMax;
+    int sirka = 10; // Můžete změnit podle zadání
+    for (int i = 0; i < vyska; i++) 
+    {
+        for (int j = 0; j < sirka; j++) 
+        {
+            if (i < 2 || i >= vyska - 2 || j == 0 || j == sirka - 1) 
+            {
+            Console.Write("*");
+            } 
+            else 
+            {
+            Console.Write(" ");
+            }
+        }
+    Console.WriteLine(); // Odřádkování na konci řádku
+    }
     myStopwatch.Stop();
     Console.WriteLine("******************************************");
     for (int i = 0; i < n; i ++)
